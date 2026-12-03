@@ -1,0 +1,2470 @@
+<!DOCTYPE html>
+<html class="ods_8b134a21-85f0-4bd2-94a9-58e437068514" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8"/>
+<meta content="SAS 9.4" name="generator"/>
+<title>Results: Program 1.sas</title>
+<style>
+/*<![CDATA[*/
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c section > table, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c section > pre, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c div > table,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c div > pre, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c article > table, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c article > pre,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j section > table, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j section > pre, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j div > table,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j div > pre, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j article > table, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j article > pre,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c p.note, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c p.warning, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c p.error, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c p.fatal,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j p.note, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j p.warning, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j p.error, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j p.fatal,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.c > table.layoutcontainer, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body.j > table.layoutcontainer { margin-left: auto; margin-right: auto }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.l table, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.l pre, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.l p.note,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.l p.warning, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.l p.error, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.l p.fatal { margin-left: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.c table, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.c pre, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.c p.note,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.c p.warning, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.c p.error, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.c p.fatal { margin-left: auto; margin-right: auto }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.r table, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.r pre, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.r p.note,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.r table, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.r pre, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.r p.note,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.r p.warning, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.r p.error, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion.r p.fatal { margin-right: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 article, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 aside, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 details, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 figcaption, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 figure, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 footer, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 header, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 hgroup, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 nav, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 section { display: block }
+html.ods_8b134a21-85f0-4bd2-94a9-58e437068514 { font-size: 100% }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body { margin: 1em; font-size: 13px; line-height: 1.231 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 sup { position: relative; vertical-align: baseline; bottom: 0.25em; font-size: 0.8em }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 sub { position: relative; vertical-align: baseline; top: 0.25em; font-size: 0.8em }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 ul, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 ol { margin: 1em 0; padding: 0 0 0 40px }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 dd { margin: 0 0 0 40px }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 nav ul, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 nav ol { list-style: none; list-style-image: none; margin: 0; padding: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 img { border: 0; vertical-align: middle }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 svg:not(:root) { overflow: hidden }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 figure { margin: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 table { border-collapse: collapse; border-spacing: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutcontainer { border-collapse: separate; border-spacing: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 p { margin-top: 0; text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 h1.heading1 { text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 h2.heading2 { text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 h3.heading3 { text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 h4.heading4 { text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 h5.heading5 { text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 h6.heading6 { text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 span { text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 table { margin-bottom: 1em }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 td, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 th { text-align: left; padding: 3px 6px; vertical-align: top }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 td[class$="fixed"], .ods_8b134a21-85f0-4bd2-94a9-58e437068514 th[class$="fixed"] { white-space: pre }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 section, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 article { padding-top: 1px; padding-bottom: 8px }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 hr.pagebreak { height: 0px; border: 0; border-bottom: 1px solid #c0c0c0; margin: 1em 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .stacked-value { text-align: left; display: block }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .stacked-cell > .stacked-value, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 td.data > td.data, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 th.data > td.data, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 th.data > th.data, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 td.data > th.data, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 th.header > th.header { border: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .stacked-cell > div.data { border-width: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer { white-space: nowrap; margin-bottom: 1em }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > p { margin: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > p > span { display: inline-block; width: 100%; white-space: normal }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .batch { display: table }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .toc { display: none }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .proc_note_group, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .proc_title_group { margin-bottom: 1em }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 p.proctitle { margin: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 p.note, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 p.warning, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 p.error, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 p.fatal { display: table }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .notebanner, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .warnbanner, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .errorbanner, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .fatalbanner,
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .notecontent, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .warncontent, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .errorcontent, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .fatalcontent { display: table-cell; padding: 0.5em }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .notebanner, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .warnbanner, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .errorbanner, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .fatalbanner { padding-right: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body > div > ol li { text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .beforecaption > h4 { margin-top: 0; margin-bottom: 0 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .c { text-align: center }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .r { text-align: right }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .l { text-align: left }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .j { text-align: justify }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .d { text-align: right }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .b { vertical-align: bottom }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .m { vertical-align: middle }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .t { vertical-align: top }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .accessiblecaption {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 a:active { color: #800080 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .aftercaption {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    padding-top: 4pt;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .batch > colgroup {
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .batch > tbody, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .batch > thead, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .batch > tfoot {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .batch { border: hidden; }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .batch {
+    background-color: #fafbfe;
+    border: 1px solid #c1c1c1;
+    border-collapse: separate;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: 'SAS Monospace', 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    padding: 7px;
+    }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .beforecaption {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .body {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bodydate {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    text-align: right;
+    vertical-align: top;
+    width: 100%;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bycontentfolder {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .byline {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bylinecontainer > col, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bylinecontainer > colgroup > col, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bylinecontainer > colgroup, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bylinecontainer > tr, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bylinecontainer > * > tr, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bylinecontainer > thead, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bylinecontainer > tbody, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bylinecontainer > tfoot { border: none; }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .bylinecontainer {
+    background-color: #fafbfe;
+    border: none;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .caption {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .cell, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .container {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .contentfolder, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .contentitem {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .contentproclabel, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .contentprocname {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .contents {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: decimal;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .contentsdate {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .contenttitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .continued {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    width: 100%;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .data, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .dataemphasis {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .dataemphasisfixed {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .dataempty {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .datafixed {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .datastrong {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .datastrongfixed {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .date {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .document {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .errorbanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .errorcontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .errorcontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .extendedpage {
+    background-color: #fafbfe;
+    border-style: solid;
+    border-width: 1pt;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+    text-align: center;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .fatalbanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .fatalcontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .fatalcontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .folderaction {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .footer {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .footeremphasis {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .footeremphasisfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .footerempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .footerfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .footerstrong {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .footerstrongfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .frame {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .graph > colgroup {
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .graph > tbody, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .graph > thead, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .graph > tfoot {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .graph { border: hidden; }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .graph {
+    background-color: #fafbfe;
+    border: 1px solid #c1c1c1;
+    border-collapse: separate;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .header {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .headeremphasis {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .headeremphasisfixed {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .headerempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .headerfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .headersandfooters {
+    background-color: #edf2f9;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .headerstrong {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .headerstrongfixed {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .heading1, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .heading2, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .heading3, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .heading4, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .heading5, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .heading6 { font-family: Arial, Helvetica, sans-serif }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .index {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .indexaction, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .indexitem {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .indexprocname {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .indextitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutcontainer, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .layoutregion {
+    border-width: 0;
+    border-spacing: 30px;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .linecontent {
+    background-color: #fafbfe;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 a:link { color: #0000ff }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: disc;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list10 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list2 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: circle;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list3, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list4, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list5, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list6, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list7, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list8, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .list9 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: disc;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem10 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem2 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: circle;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem3, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem4, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem5, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem6, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem7, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem8, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .listitem9 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .note {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .notebanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .notecontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .notecontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .output > colgroup {
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .output > tbody, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .output > thead, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .output > tfoot {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .output { border: hidden; }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .output {
+    background-color: #fafbfe;
+    border: 1px solid #c1c1c1;
+    border-collapse: separate;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .pageno {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    text-align: right;
+    vertical-align: top;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .pages {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: decimal;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .pagesdate {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .pagesitem {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .pagesproclabel, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .pagesprocname {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .pagestitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .paragraph {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .parskip > col, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .parskip > colgroup > col, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .parskip > colgroup, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .parskip > tr, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .parskip > * > tr, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .parskip > thead, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .parskip > tbody, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .parskip > tfoot { border: none; }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .parskip {
+    border: none;
+    border-spacing: 0;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .prepage {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    text-align: left;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .proctitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .proctitlefixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowfooter {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowfooteremphasis {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowfooteremphasisfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowfooterempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowfooterfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowfooterstrong {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowfooterstrongfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowheader {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowheaderemphasis {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowheaderemphasisfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowheaderempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowheaderfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowheaderstrong {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .rowheaderstrongfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter10, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter2, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter3, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter4, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter5, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter6, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter7, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter8, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemfooter9 {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle10, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle2, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle3, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle4, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle5, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle6, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle7, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle8, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systemtitle9 {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > col, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > colgroup > col, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > colgroup, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > tr, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > * > tr, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > thead, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > tbody, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer > tfoot { border: none; }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .systitleandfootercontainer {
+    background-color: #fafbfe;
+    border: none;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .table > col, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .table > colgroup > col {
+    border-left: 1px solid #c1c1c1;
+    border-right: 0 solid #c1c1c1;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .table > tr, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .table > * > tr {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 0 solid #c1c1c1;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .table { border: hidden; }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .table {
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 1px 0 0 1px;
+    border-collapse: collapse;
+    border-spacing: 0;
+    }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titleandnotecontainer > col, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titleandnotecontainer > colgroup > col, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titleandnotecontainer > colgroup, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titleandnotecontainer > tr, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titleandnotecontainer > * > tr, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titleandnotecontainer > thead, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titleandnotecontainer > tbody, .ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titleandnotecontainer > tfoot { border: none; }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titleandnotecontainer {
+    background-color: #fafbfe;
+    border: none;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .titlesandfooters {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .usertext {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 a:visited { color: #800080 }
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .warnbanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .warncontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_8b134a21-85f0-4bd2-94a9-58e437068514 .warncontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+/*]]>*/
+</style>
+</head>
+<body class="body">
+<div id="div_8b134a21-85f0-4bd2-94a9-58e437068514" class="c body">
+<h1 class="body toc">Results: Program 1.sas</h1>
+<p class="usertext"><span class="c" style="font-size: 14pt; font-weight: bold">Research Question</span>How does breast cancer screening completion differ between urban and ruralpatients, and to what extent do age, insurance status, and access to careinfluence screening rates?Hypothesis:Rural patients will be less likely than urban patients to be up-to-date onbreast cancer screening after controlling for age, insurance status,annual wellness visits, primary care provider assignment,and screening reminders.</p>
+<p class="usertext"><span class="c" style="font-size: 14pt; font-weight: bold">Data Management</span>The dataset was reviewed for completeness and consistency.Categorical variables were assigned labels and formatted for analysis.Missing values were evaluated prior to statistical modeling.</p>
+<section id="IDX" data-name="Freq" data-sec-type="proc">
+<h1 class="contentprocname toc">The Freq Procedure</h1>
+<section>
+<h1 class="contentfolder toc">Table Race_Ethnicity</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Race_Ethnicity</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Race_Ethnicity</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br/>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br/>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Asian</th>
+<td class="r data">37</td>
+<td class="r data">7.40</td>
+<td class="r data">37</td>
+<td class="r data">7.40</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Black</th>
+<td class="r data">92</td>
+<td class="r data">18.40</td>
+<td class="r data">129</td>
+<td class="r data">25.80</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Hispanic</th>
+<td class="r data">88</td>
+<td class="r data">17.60</td>
+<td class="r data">217</td>
+<td class="r data">43.40</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Other</th>
+<td class="r data">16</td>
+<td class="r data">3.20</td>
+<td class="r data">233</td>
+<td class="r data">46.60</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">White</th>
+<td class="r data">267</td>
+<td class="r data">53.40</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX1">
+<h1 class="contentfolder toc">Table Insurance</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Insurance</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Insurance</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br/>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br/>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Commercial</th>
+<td class="r data">246</td>
+<td class="r data">49.20</td>
+<td class="r data">246</td>
+<td class="r data">49.20</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Medicaid</th>
+<td class="r data">91</td>
+<td class="r data">18.20</td>
+<td class="r data">337</td>
+<td class="r data">67.40</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Medicare</th>
+<td class="r data">140</td>
+<td class="r data">28.00</td>
+<td class="r data">477</td>
+<td class="r data">95.40</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Uninsured</th>
+<td class="r data">23</td>
+<td class="r data">4.60</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX2">
+<h1 class="contentfolder toc">Table Rural_Urban</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Rural_Urban</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Rural_Urban</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br/>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br/>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">170</td>
+<td class="r data">34.00</td>
+<td class="r data">170</td>
+<td class="r data">34.00</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Urban</th>
+<td class="r data">330</td>
+<td class="r data">66.00</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX3">
+<h1 class="contentfolder toc">Table Annual_Wellness_Visit</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Annual_Wellness_Visit</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Annual_Wellness_Visit</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br/>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br/>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">156</td>
+<td class="r data">31.20</td>
+<td class="r data">156</td>
+<td class="r data">31.20</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">344</td>
+<td class="r data">68.80</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX4">
+<h1 class="contentfolder toc">Table No_Show_History</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">No_Show_History</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">No_Show_History</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br/>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br/>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">0</th>
+<td class="r data">322</td>
+<td class="r data">64.40</td>
+<td class="r data">322</td>
+<td class="r data">64.40</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="r data">101</td>
+<td class="r data">20.20</td>
+<td class="r data">423</td>
+<td class="r data">84.60</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="r data">77</td>
+<td class="r data">15.40</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX5">
+<h1 class="contentfolder toc">Table PCP_Assigned</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">PCP_Assigned</th>
+</tr>
+<tr>
+<th class="b header" scope="col">PCP_Assigned</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br/>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br/>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">53</td>
+<td class="r data">10.60</td>
+<td class="r data">53</td>
+<td class="r data">10.60</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">447</td>
+<td class="r data">89.40</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX6">
+<h1 class="contentfolder toc">Table Reminder_Sent</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Reminder_Sent</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Reminder_Sent</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br/>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br/>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">125</td>
+<td class="r data">25.00</td>
+<td class="r data">125</td>
+<td class="r data">25.00</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">375</td>
+<td class="r data">75.00</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX7">
+<h1 class="contentfolder toc">Table Up_To_Date_Screening</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Up_To_Date_Screening</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Up_To_Date_Screening</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br/>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br/>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">118</td>
+<td class="r data">23.60</td>
+<td class="r data">118</td>
+<td class="r data">23.60</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">382</td>
+<td class="r data">76.40</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+</section>
+<section data-name="Means" data-sec-type="proc">
+<hr class="pagebreak"/>
+<div id="IDX8" class="systitleandfootercontainer" style="border-spacing: 1px">
+<p><span class="c systemtitle">Age Summary Statistics</span> </p>
+</div>
+<div class="proc_title_group">
+<p class="c proctitle">The MEANS Procedure</p>
+</div>
+<h1 class="contentprocname toc">The Means Procedure</h1>
+<article aria-label="Summary statistics">
+<h1 class="contentitem toc">Summary statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Summary statistics">
+<caption aria-label="Summary statistics"></caption>
+<colgroup><col/><col/><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="6" scope="colgroup">Analysis Variable : Age Age</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">Mean</th>
+<th class="r b header" scope="col">Median</th>
+<th class="r b header" scope="col">Std Dev</th>
+<th class="r b header" scope="col">Minimum</th>
+<th class="r b header" scope="col">Maximum</th>
+<th class="r b header" scope="col">N</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="r data">57.8460000</td>
+<td class="r data">59.0000000</td>
+<td class="r data">10.4276438</td>
+<td class="r data">40.0000000</td>
+<td class="r data">74.0000000</td>
+<td class="r data">500</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section data-name="SGPlot" data-sec-type="proc">
+<hr class="pagebreak"/>
+<h1 class="contentprocname toc">The SGPlot Procedure</h1>
+<article id="IDX9" aria-label="The SGPlot Procedure">
+<h1 class="contentitem toc">The SGPlot Procedure</h1>
+<div class="c">
+<img style="height: 480px; width: 640px" alt="The SGPlot Procedure" src="data:image/png;base64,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MAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIILOA//znPz/66KN6vb5Pnz5z584tLy9Xxw0GQ2hoaGhoqMFgMC3c6iAAAF2UzAJ+8803k5KSzpw588033/Tu3XvevHlCCIPBsGnTpvz8/A8//PAPf/iDWretDgIA0HXJLOD9+/fPnj3bz8/Pz88vPT392LFjQogtW7ZkZmYGBgYGBARkZGRs3brV0iAAAF1XpzgGXF1dnZWVFRkZKYQoKSmJiIhQx8PDw0+ePGlpEACArstJdgCh0+mEEN7e3l999ZUQwmg06vV6dZaPj099fb2lQZPvzvxQVVVtuuji7NwxyQEA0Ez+FvD169fLyspWrFiRlJQkhPD09KyqqlJnGY1GT09PS4MmTo6Ozs5Opn9OTo4dew8AALCZ/AJ2dHTs3bv3woULv/76ayFESEhIQUGBOqu4uDg4ONjSoMl9gQEPhT1g+jc0JFgAANC5ydwFPW3atGeeeWbChAkODg4bN26cMmWKECI5OTktLW3IkCGOjo7Lli2bP3++pUEAALoumQX861//eu3atfPnz3d1dY2NjX377beFEImJiUKImJgYRVFSU1PV/dKtDgIA0HXJLOBJkyZNmjSp5XhiYqLauLccBACgi5J/DBgAgDsQBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAAElDAAABIQAEDACABBQwAgAQUMAAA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"/>
+</div>
+</article>
+</section>
+<section data-name="SGPlot" data-sec-type="proc">
+<hr class="pagebreak"/>
+<h1 class="contentprocname toc">The SGPlot Procedure</h1>
+<article id="IDX10" aria-label="The SGPlot Procedure">
+<h1 class="contentitem toc">The SGPlot Procedure</h1>
+<div class="c">
+<img style="height: 480px; width: 640px" alt="The SGPlot Procedure" src="data:image/png;base64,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mZnJKWgAACQggAEAkIAABgBAAgIYAAAJCGAAACQggAEAkIAABgBAAgIYAAAJCGAAACQggAEAkIAABgBAAgIYAAAJCGAAACQggAEAkIAABgBAAivZBQBNkJmZKbsEwPT4UfaOiQBGO8NHFcwM/6zssDgFDQCABBwBA2grHnzqnfomHflkeouu+sO/BNc3aeLXGS26anRYHAGjfVOpVLdtuW0PdRnXg6ur6+jRo297RrGp/SuKiormz5/fr18/BweHu+66a8mSJWVlZUb0Y4TRo0e3zoqEEEF9/er+V9/MKpVq06ZNtVqMXnX/HnfX/a/ubNeuXbvrrruKi4t1LUVFRXfddde1a9eMXjU6JgIYHZ32X2oNG9FJdnZ2RETEyJEjz5w5Y/I6//rXvz777LM///xzeXn5N998079///nz55t8LQYdOHCgdVZkhNWrV+fm5rbmGl1cXGbMmLF48WJdy+LFi2fOnOni4tKaZcAMEMAwWyqVateuXR4eHhEREUVFRU1dvLS09NFHH3V1dX388cevXr3amEV8fX1ffvnlmTNnLlq0SGk5ePDgfffdZ29vHxQU9OWXX4p/HaLpjrOvX78+btw4Nze36Ojoho9oz5w5Y2Njowx7eno+9thjb775pjJ68+bNV1991cfHp0ePHh988IHu5e/cuXPUqFH1rcVgo0ql2rx5s7+/v6+v76FDh3SNDUwtLCyMiIhwdXV9++23m3MAapylS5c+99xzdduN+PM13nPPPZeWlvb7778LIX7//fdjx449++yzop5Nev78+VGjRjk5OQUFBe3Zs8e0laBdI4Bhzk6cOHH27Nnw8PB58+Y1ddmkpKT77rvv4sWLwcHB//3f/934BZ9++uljx44pw6mpqQkJCUVFRQkJCS+88IIQQv9QWwgxf/780NDQ3Nzc8ePHL126tIFu161bN3z48LfffrvuAd/KlSstLCxycnI+++yztLQ0XXteXt7hw4frW0t9q87MzExPT1+4cOGMGTPqllF36rx58x577LFLly618pGoYuzYsTY2Nlu3bq3VbvSfrzGsrKwWL148d+5cIcSrr766ZMkSKysrUc8mjY6Onjt3bn5+/ooVK7Zv327aStCuqTIyMniuA+1FZmZmrd1VpVLVOmOsa1GpVCUlJW5ubgUFBffcc8/Fixcb7rxWV927d8/IyHB3d8/Lyxs0aNC5c+cauWBFRYWLi8vNmzf157lx44azs7PSqD+/n5/f999/7+npWV5e3r9//99++62BCrOysjZt2rRz504/P7+XX3553LhxSvudd9753XffeXh41Krq559/DgoKqm8tBht1tVVVVdnb21dXV9fapHWn+vr6nj592s3N7ebNmzY2NkacwNd58Kl3DF7xPZ1zzuBNWEo9eXl5w4YN++qrrzp37qyrsPF/PsWHfwk2eMU382xWfTdhhYWFjRkzZv/+/cePH1daDG7S4ODgMWPGTJs2rXv37gb7qbtXoyPIzMzkCBjtm0qlunXrlm705s2bFhb/3qvd3NyEEO7u7oWFhU3tOS8vT7mq5+HhkZeX1/gFc3Nzvby8lOGcnJxx48b16NHDw8NDv079tXh5ealUKkdHxwsXLjTc8913371u3brz588vW7YsJSXlrbfeUtovXbqkvNJalPStby0Nr9rGxqampqa+SvSnFhUVOTs7CyGsra0brr+FeHt7JyUlTZ/+Hwlt9J+v8VavXv3KK6+sWbNGf6V1N+k///lPCwuL0NDQwYMHf/311y1RCdopAhjtW8+ePfXvOv7xxx979eqlG1VuVS0sLPTx8Wlqz97e3gUFBcri3t7ejV/w73//+4MPPqgMR0dHDxgw4MSJEyUlJQZn9vHx0Wg0yhnpysrKxvRvYWERFha2c+dO3ZnVO+64o7S0tIFFDK7FiFUb5O3traxdo9EY3UkzTZo0SaPR7N69W78q4/58jXffffcJIe69915di4+PT0FBQa1N6uLisnjx4rNnz86ZM0d30gIQBDDau0WLFsXHx//www8VFRXffvttfHy8/u2pS5YsuXbt2saNGx9//PGm9vzoo4+uW7fu+vXr69ate+yxxxqzSG5u7vr16995550FCxYoLfn5+Y888oidnZ1yxVQ5Z3vPPffk5OQoM4wdO3bTpk3l5eVffPHFhAkTGuh88uTJ27ZtO3v2bFVV1cWLF1euXDl06FBl0jPPPLN27dpr165lZWWNHz++7rIG19L4VTfs4Ycf3rx5c2lp6WuvvWZ0Jzqnc87V/a8xC6akpOhf6Tfiz5d5Nqvuf00qfuzYsYsWLbp27Zr+Jo2JidmzZ095ebmHh0ePHj2a1CHMXEZGhhZoJwzurocPHx4yZIiTk9P9999/9OhRXbsQ4uOPP3Zzc4uMjCwpKblt50LvMSStVltSUjJmzBgXF5cxY8Y0vLju3eTs7DxmzJjs7GzdpK1bt3p4ePTp0+ejjz7y9vb+888/tVrtL7/80rdv37CwMK1WW1ZWNmnSJDc3t8DAwO3btzewlqtXr/7tb3/r0aOHjY2Nv7//nDlzrl69qkyqqqqaPXt2586dlbug674cg2sx2CgMPZdVd0B/uKCgYOTIkS4uLu+9916tbdjSaq3u3Xff1bU0/s9nwgIMbtLdu3ffc889Tk5OI0aMOH/+fN1O+BDumDIyMrgJC+1Jk25XqXt/FlpUcXHxHXfcUV5eLruQdoabsDombsIC0FxPPfXUrl27rl279uabb+pfEAXQMAIYHUgzv3Wy+V9a2XbWYkIxMTHLli3r2rXr0aNHN27cKLscoN3gxxhgtuqef27mGenWOaHd7k6bR0dHR0dHy64CaH8IYLQz/HgqAPNAAKM94V4VAGaDa8AAAEhAAAMAIAEBDACABAQwAAASEMAAAEhAAAMAIAEBDACABAQwAAASEMAAAEhgJfhuPwAAWt3/Ax/g89D8CulsAAAAAElFTkSuQmCC"/>
+</div>
+</article>
+</section>
+<p class="usertext"><span class="c" style="font-size: 14pt; font-weight: bold">Crude Logistic Regression Results</span>The crude model evaluates the association between rural versus urbanresidence and breast cancer screening completion without adjustmentfor other patient characteristics.</p>
+<section data-name="Logistic" data-sec-type="proc">
+<hr class="pagebreak"/>
+<div id="IDX11" class="systitleandfootercontainer" style="border-spacing: 1px">
+<p><span class="c systemtitle">Crude Logistic Regression</span> </p>
+</div>
+<div class="proc_title_group">
+<p class="c proctitle">The LOGISTIC Procedure</p>
+</div>
+<h1 class="contentprocname toc">The Logistic Procedure</h1>
+<article aria-label="Model Information">
+<h1 class="contentitem toc">Model Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Model Information">
+<caption aria-label="Model Information"></caption>
+<colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Model Information</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Data Set</th>
+<td class="data">FINAL.BC</td>
+<td class="data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Response Variable</th>
+<td class="data">Up_To_Date_Screening</td>
+<td class="data">Up_To_Date_Screening</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Response Levels</th>
+<td class="data">2</td>
+<td class="data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Model</th>
+<td class="data">binary logit</td>
+<td class="data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Optimization Technique</th>
+<td class="data">Fisher&apos;s scoring</td>
+<td class="data">&#160;</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX12" aria-label="Observations Summary">
+<h1 class="contentitem toc">Observations Summary</h1>
+<table class="table" style="border-spacing: 0" aria-label="Observations Summary">
+<caption aria-label="Observations Summary"></caption>
+<colgroup><col/><col/></colgroup>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Read</th>
+<td class="r data">500</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Used</th>
+<td class="r data">500</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX13" aria-label="Response Profile">
+<h1 class="contentitem toc">Response Profile</h1>
+<table class="table" style="border-spacing: 0" aria-label="Response Profile">
+<caption aria-label="Response Profile"></caption>
+<colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Response Profile</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">Ordered<br/>Value</th>
+<th class="b header" scope="col">Up_To_Date_Screening</th>
+<th class="r b header" scope="col">Total<br/>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="data">Yes</td>
+<td class="r data">382</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="data">No</td>
+<td class="r data">118</td>
+</tr>
+</tbody>
+</table>
+<div class="proc_note_group">
+<p class="c proctitle">Probability modeled is Up_To_Date_Screening=&apos;Yes&apos;.</p>
+</div>
+</article>
+<article id="IDX14" aria-label="Class Level Information">
+<h1 class="contentitem toc">Class Level Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Class Level Information">
+<caption aria-label="Class Level Information"></caption>
+<colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Class Level Information</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Class</th>
+<th class="b header" scope="col">Value</th>
+<th class="c b header" scope="col">Design Variables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&#160;</th>
+<th class="rowheader" scope="row">Urban</th>
+<td class="r data">0</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX15" aria-label="Convergence Status">
+<h1 class="contentitem toc">Convergence Status</h1>
+<table class="table" style="border-spacing: 0" aria-label="Convergence Status">
+<caption aria-label="Convergence Status"></caption>
+<colgroup><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" scope="col">Model Convergence Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="c data">Convergence criterion (GCONV=1E-8) satisfied.</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX16" aria-label="Fit Statistics">
+<h1 class="contentitem toc">Fit Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Fit Statistics">
+<caption aria-label="Fit Statistics"></caption>
+<colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Model Fit Statistics</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Criterion</th>
+<th class="r b header" scope="col">Intercept Only</th>
+<th class="r b header" scope="col">Intercept and Covariates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">AIC</th>
+<td class="r data">548.425</td>
+<td class="r data">545.707</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">SC</th>
+<td class="r data">552.640</td>
+<td class="r data">554.136</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">-2 Log L</th>
+<td class="r data">546.425</td>
+<td class="r data">541.707</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX17" aria-label="Global Tests">
+<h1 class="contentitem toc">Global Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Global Tests">
+<caption aria-label="Global Tests"></caption>
+<colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Testing Global Null Hypothesis: BETA=0</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Test</th>
+<th class="r b header" scope="col">Chi-Square</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Likelihood Ratio</th>
+<td class="r data">4.7184</td>
+<td class="r data">1</td>
+<td class="r data">0.0298</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Score</th>
+<td class="r data">4.8252</td>
+<td class="r data">1</td>
+<td class="r data">0.0280</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Wald</th>
+<td class="r data">4.7842</td>
+<td class="r data">1</td>
+<td class="r data">0.0287</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX18" aria-label="Type 3 Tests">
+<h1 class="contentitem toc">Type 3 Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Type 3 Tests">
+<caption aria-label="Type 3 Tests"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Type 3 Analysis of Effects</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Wald<br/>Chi-Square</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<td class="r data">1</td>
+<td class="r data">4.7842</td>
+<td class="r data">0.0287</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX19" aria-label="Parameter Estimates">
+<h1 class="contentitem toc">Parameter Estimates</h1>
+<table class="table" style="border-spacing: 0" aria-label="Parameter Estimates">
+<caption aria-label="Parameter Estimates"></caption>
+<colgroup><col/><col/></colgroup><colgroup><col/><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="7" scope="colgroup">Analysis of Maximum Likelihood Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Parameter</th>
+<th class="b header" scope="col"> &#160;</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Estimate</th>
+<th class="r b header" scope="col">Standard<br/>Error</th>
+<th class="r b header" scope="col">Wald<br/>Chi-Square</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Intercept</th>
+<th class="rowheader" scope="row">&#160;</th>
+<td class="r data">1</td>
+<td class="r data">1.3488</td>
+<td class="r data">0.1361</td>
+<td class="r data">98.2218</td>
+<td class="r data">&lt;.0001</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.4735</td>
+<td class="r data">0.2165</td>
+<td class="r data">4.7842</td>
+<td class="r data">0.0287</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX20" aria-label="Odds Ratios">
+<h1 class="contentitem toc">Odds Ratios</h1>
+<table class="table" style="border-spacing: 0" aria-label="Odds Ratios">
+<caption aria-label="Odds Ratios"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Odds Ratio Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">Point Estimate</th>
+<th class="c b header" colspan="2" scope="colgroup">95% Wald<br/>Confidence Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban Rural vs Urban</th>
+<td class="r data">0.623</td>
+<td class="r data">0.408</td>
+<td class="r data">0.952</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX21" aria-label="Odds Ratios with 95% Wald Confidence Limits">
+<h1 class="contentitem toc">Odds Ratios with 95% Wald Confidence Limits</h1>
+<div class="c">
+<img style="height: 480px; width: 640px" alt="Plot of Odds Ratios with 95% Wald Confidence Limits" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAHgCAIAAAC6s0uzAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAfoklEQVR4nO3deZgU9Z348e9wCAMDA6OAYETc1cewiAcqYoTI5RFBlKxGzRKfuIfHBt1DiUc0RuNPklU28Uk2kawLCQGiJEFAQ1yJWRV342aSmME1atSNwMIAAsN9Q/3+qMd+OnM0AwIfRl+vx8enu6q66ttV3f2mu2tmympqahIAcGi1SSmdcsop0cMAgA+RRYsWtYoeAwB8GAkwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAaammTp06aNCgioqKioqKQYMGfe973yuxcFlZWVlZ2b7OKrF8Qffu3YcOHfrkk0/u2+hTGjx48JAhQ/b1VvunxLaaefcffPDB3r17l5eXDx48uPhPqNXbG4Xpb7/99tlnn92xY8fzzjtvyZIl+cSf//znF110UaPr79mzZ1lZ2R/+8IeU0q5du9q3b19WVta6destW7aklBYvXlxWVtazZ88SI9zvQzx37txhw4ZVVlZ26NBh4MCB3/zmN3fs2FFiQ3v14osv9u/fv02bNscff3w6EDv/4CkxgH19fB7Kx/MHR01NTQYtzfXXX9/wwTx+/Pimls8X2NdZJZZv6Nvf/nZzbli4OmjQoMGDBzd/u+9H8bbqDaM5d3/KlCnF9/Soo45asWJF8c0LCjfJQzt79uyU0qWXXppl2Z49e84666zf/va3jW5i1KhRKaW5c+dmWVYc+JdeeinLsvzfNxdddFGJQe7fIb7nnnsaHsqRI0eW3iGl9e3bN1/PZz/72azkgd7Xx94BV2IA+/r4LPEYo1E1NTUCTMszd+7clNIRRxwxadKk5cuX19bWTpo0qW3btimlp556qtGbHPAA55f37NlTW1t7yy23pJT+5E/+pPk3DLQfAc7/YunkyZPXrVs3bty4lNLtt99e+uYdO3ZMKW3dujWl1KVLlyzLpk+ffs011zS1ibvvvjuldP/992dZNnXq1JRSmzZtUkqPPPJIlmUPPPBA8Uabc7+aM+s//uM/8g39y7/8y4YNG5YtWzZ37twhQ4bMmjWrxIb2qlWrVimlxYsX73XJ8IfEQRpA+P1qEQSYFukTn/hESumee+4pnviFL3whpTRq1KjClMmTJ3fr1u3oo4/+7ne/W+8VoalZv//970ePHl1VVVVVVXXBBRc8++yzDbfe8MVl/fr1KaX27dvnVxcuXDh27NiuXbt26dLlk5/8ZG1tbdbYO8V665kyZcqJJ57Ytm3bE0888Xvf+15heukhLVu2rKysrLKycseOHVmWPf744yml2bNnZ1m2bdu2ioqKsrKy5cuX19tow2HMnDnz5JNP7tix49ChQ//3f/+33l3u0KFDSmnLli1ZluWfEp966qlN7Y1cZWVlfpOUUteuXbdt2/bRj360RJPmzJmTUrrqqquyLLv55ptTSpdeemlK6YYbbsiy7Oqrr04pPfbYY03t3oYjKXH0C8aOHZtSmjBhQlOjypo+Lk3tt3q7d58G9uqrr15++eVHHXXU6NGjX3nllb1uK/eLX/ziwgsv7Ny5c5cuXYYPH/7MM8+UXluxZv6rJb88Y8aMP/uzPzv22GNnzJhxxx139OzZ87jjjnvhhRfqLd/wMdacp9WHkADTIh155JEppbfeeqt44ptvvplS6tatW371Zz/7WeEloHXr1sWvJiVmDRgwoPi1o0+fPg23Xu81a/Xq1XfddVdxk4477rjilfz5n/95trcAP/XUU/UWePrpp5s5pDPPPDOllL/s5un6h3/4hyzL5s+fn1I666yzspIvjqmBCy64oN4mTjjhhJTSI488snHjxsmTJ6eUKioqivdGeXn5sGHDnn/++cJN8o+U838QjBkz5qGHHvr85z9f4pjm3xP369cvy7L8q8T8c45BgwZlWXbyySenlF5//fWmdm+9/VniEBfr3r17SumNN95oalQljktT+63e7m3+wKqrq9u3b1+Y27Fjx+rq6tLbyrLsxRdfzD/7KTjnnHNKr61YU3smayzAjTrjjDPqLV9vgax5T6sPIQGmRco/nNy6dWvxxPzNVps2bfKrI0aMSCnddtttdXV1Dz/8cPGrSYlZ+fu2f/qnf1q6dOmUKVNuvfXWhltv9GWodevW8+bNyxf4x3/8x29/+9sbNmx46aWXUkpVVVXFN6y3nvzyueeem1K6++67169ff9ttt6WUhgwZ0swhffnLX07vff+dv9Ll0b3xxhtTSl/+8pezxl5M6w3j6quvXr169Y9+9KP8xbreJiZOnFjv/rZt2zafddJJJ+WHI98Jzz33XD797bffHjx4cMeOHYcMGfKb3/zmhBNOqK6uHjhwYIcOHT7+8Y83+la4W7dubdu23bZtW6dOnTp16rRz584OHTp07Nhx69atbdu27dChw+7du5u5e0sc4mL5yPN39o0qcVzydd5www1r166tt99KHOgSAxs5cmRKadq0aVu3bp0xY0ZKafTo0Xvd1tChQ1NK48aNW7Nmzeuvvz506ND88/MSayvW1J7JGnvMTJw48eWXX84vf/WrX/3Vr36Vij74KfEYa87T6kNIgGmRunXrlhq8A37rrbdSSt27dy9eZu3atfnV4leEErO+9rWv5V/gHX300d///vcb3XpqoFevXr/4xS8KC2zevPnuu+/u379//j1o6fLll7t27ZpSWrduXZZla9euLe7KXoeUn7LUu3fvjRs3tm7dunPnzm3atNm0adOxxx6b3jvLcq/D2L59e5ZlhbN/621i165d9913X+/evSsrK//iL/6ieD8X7vJ9992XUhoxYkTDEd56663//M//fOGFF6Y/Pi2rnnyBPDB55wYOHJhS+uEPf5jeeyvczN1b4hAXyz9KKfEOuMRxyde5Z8+ehvutxIEuMbB8MMWOPPLIvW4r/3Zg1apV+dWtW7fu2rWr9NqKNbVnsiYeM7t37270clPL55rztPoQEmBapDFjxqSU7r333uKJX/rSl4pf2Tt37lx46cz++BWhxKwsy377299eddVV+ceDd9xxR8OtFy//3HPPlZeXp5S++93vFha44oor6r32Nbqh4qv5C31dXV2WZWvWrKn3crnXIeU/7vLggw8W/v/QQw+llI477riG2yoxjIZXG1q4cGFKafjw4fWmb9iwIaXUoUOHetMXL17ct2/f7du356koPi2rnjvvvDOllB/cm2++Ocuy6667rjAl/zI4a97uLX2ICy6++OKU0i233NLUnS1xXErstxKzSgws3z/FysrK9rrC/FYrV67Mr27bti0PcIm1FStxuJu6R/t6ObfXx/CHkADTIuVfpLVr1+7hhx+ura1dsWLFww8/3K5du5TSz372s3yZ/MPDu+66q66urvAJ6l5nTZgw4fHHH9+4cWP+cy+dOnVquPV6Ly7PPPNMu3bt2rVrV3gTnCd5zpw5+XlhhYXzV5/Cz+EUzxo8eHA+pA0bNtx6662p6KPO5gwp/+q3qqqqa9eu27dvz892SSnddNNNDbdVYhgNr+buvPPOb3zjGytWrHjzzTfPOOOMlNI3vvGNLMtuuOGG73znO8uWLaurq/v85z+fUurbt2+9244bN27mzJnZe59Dbt68OaXUtWvXhvcif++bf6OZ/4PmW9/6VmFKfjp0id3bzENc7Cc/+UlKqXXr1hMnTnz33XeXLVs2Z86c4rOgSxyXEvutxKwSA8s/TH7ooYcKeW7qoDS8Vf4R9BtvvDFixIh88CXWVmLNTc3a18v1HmPNeQx/CAkwLVX+cl/PbbfdVljg6aefLkyvd7ZLiVn1TvAZMGBAw003fM168skn27Zte/TRRy9dujTLsj59+tQbWH6Kcv7DPOm9Hw8tXk+Jk32aM6Rnn302n3vllVdmWXbVVVflVxcsWNBwzCWG0ei9y7LsT//0T4vH0L9//23btmVZ1qtXr3rDnjZtWvENX3755bPOOiv/7HT06NHpvdOyLrvssob3Ij+/Ope/Lv3Xf/1XYUr+A8Eldm/xyEsc4nr+7u/+LjUwdOjQvR6XEvutxKwSA3vhhRfqnU5VGEaJFTa8Vf5ZfYm1FWt43xu9F/t6ud5jrDmP4Q8hAaYFe+yxxz72sY916NChQ4cO55xzzg9+8IN6C0yZMqVHjx69evWaOXNmvZewpmYtWLBg+PDhlZWVXbt2vfDCC3/3u9813G69VeV++MMftm7d+owzztiyZcvs2bO7d+/ep0+fRx99NH/pyb+u/uUvfzlgwIC2bdvmZ4E2HFLhx12KP9BuzpB27tyZf1g6derULMumTZuWUurcuXNepnrbKj2MRu/dggULRowYUVlZ2b1797/6q79699138+nPP//8mDFjevXqVVFRMXDgwMJpaAXnn3/+z3/+8/xy4bSspk7Cyt775rJdu3Y7d+7MsmzTpk35d4etWrXavHlzvkxTu7eZh7ih6dOnn3POOfkDacCAAQ8++GDxaVlNHZcS+630Li0xsIULFw4fPrxjx45du3YdNmxY4QeKSq/wxRdfHDlyZEVFRWVl5cc//vHCPxGaWluxgxTgeo+x5jyGP4RqamrKampqCv9aAQAOgUWLFvld0AAQQIABIIAAA0AAAQaAAAIMAAEEGAACCDAABBBgAAjQJnoAHDDzfvpM7YoV0aMAIPU6uscln7iw9DIC/MFRu2LF9ddec7C3snHjxk6dOh3srXAATZ467RA8MDhQPMValqaO1+Sp0/Z6Wx9Bs282bdoUPQT4IPMUa1nez/ESYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAAB9iHAZWVlZWVlbdq0Oe2006qrq/djY2VlZc2Z1XCxEjds/qYP3uD39eYH4w6WsOjR+w/eyonisEJLt2/vgLMs27Zt20033XTdddcdpAEdPC168O/Hokf/X/QQOPAcVmjp9vkj6DZt2nz6059+4403UmPv6srKyr75zW+ef/75KaWhQ4fmbzpPOOGEefPm7euGileVUvrXf/3XY4899pxzznnnnXcaXXlZWdmUKVP69OnTt2/f7du3H9TBv/vuu8ccc8zOnTtTSrt27erdu/fq1atnzpz50Y9+tH379v369XviiSdC7uAHxk9eXDLwmic6fXzqwGue+MmLS6KHA3Dg7XOAd+3aNW3atAEDBjS1wPr16xcsWJBSeu6557Is27Fjx8yZMz/3uc/tx+AKq0opvfrqq6+++urw4cNvuummpla+aNGi6urqe++996677jqog+/WrduZZ545f/78lNJPf/rTM88886ijjho/fvzkyZPr6uomTpw4a9askDv4wfCTF5eM/vunq3/37qYtO6t/9+7ov39ag4EPoJqamqx5Cjc5++yz33777XxK8dz8/+vXr8+nvPbaa5dffnmfPn3Ky8sLc0usvMSqCnPXrVvXuXPn0ivfvXt3ww0d8MH/+Mc/vuyyy7IsGzt27Lx587Is+853vnPUUUddffXV+foP8R3MsuyRKd9rODHLsu+f3b7R6ftn+fLlB3BtjTrrM7PTGZOL/zvrM7MP9kZbnOYf1qYeGByeDsFTjAOoqeO11+ddTU1Nm32qdZZlr7322o033lhZWZlP2bNnT6tWrXbs2FFYpnPnzvmFsWPHjhs3btKkST169Gjfvn3pNXfp0mX79u3t2rXbunVrVVVVvVUV7N69+4gjjii98latGn9bf2AHP3r06PHjx7/22mvV1dX5+92/+Zu/+fSnP/2jH/3ohhtuGDNmzPjx4w/xHUwp1dbWNjp9+qDypm5yGHpl11dT+qO7/Mrvlrasu3BoNHW438+SHA4cr5al4fHq1KlTs265T++A8wu/+tWvRowYsWHDhm7duj3++ONr16699tprU4O3iVVVVb/5zW9WrlyZn/S0Z8+e1PQ74Msuu+ynP/3prl27fvzjH3/yk5/MGrxlvP3229evXz9hwoRPfepTe115ww0djMGPHz++X79+t9xyS371yiuvnD179ubNm6urq6uqqg7xHcy8A/6Q8Q74g8o74Jbl/bwD3p8AZ1n2/PPPX3zxxY8++mi3bt0+8pGP5GcJ1VtmxowZVVVVJ5100vTp03v06LF06dISAV68ePF5551XUVExbNiwJUuWZA369Mgjj/Tq1WvIkCFLly7d68pLBPgADj7/caZXXnklvzp79uzTTz+9vLz8xBNPnDVr1iG+g9kHKMBPLVxcL8BPLVx8sDfa4gjwB5UAtyzvJ8BlNTU1p5xyyj693ebwNHnqtOuvvabh9OmDyse9tPVAbaW2trZnz54Ham1N+cmLS+79zq9fe2dd3z5d7rnujFGDex/sLbY4zT+sTT0wODwdmqcYB0pTx2uvz7tFixbt23fAB0TDXzqRFZ0kxQF3yl+3vFOmRw3uLbqltcTDChQLCLDcHmKn/PUXoofAgeewQkvnd0EDQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABCgTfQAOGA6VVRMnjotehQcjjww4BDr1KnjXpcR4A+OT1/xyUOwlclTp11/7TWHYEMcKA5Zy+J4tSzv53j5CBoAAggwAAQQYAAIIMAAEECAASBAWU1NzSmnnBI9DAD4EFm0aJF3wAAQQIABIIAAA0AAAaZJdXV1o0aNqqysHDVqVF1dXfGssj8WNUKKLV++fMKECY0ejhKHkigljpfn1+Fpzpw5Z5xxRkVFxbnnnvs///M/xbP27ykmwDTpS1/60umnn7506dLTTjvt3nvvrTc3KxIyPOrp37//mjVrGp1V+lASosTxSp5fh6Vp06Z97WtfW7ly5ZVXXvmZz3ymeNb+PcWcBU2TTjjhhIULF/bs2XP58uXnnXfem2++WZhVVlbmdeHw1OihKXEoidXo8fL8Osxt2rSpZ8+eGzduLEzZj6eYs6Appba2tnv37imlHj161NbWFs+qqqrq0aNHZWXlmDFjlixZEjRAmqvEoeQw5Pl1mJs3b97o0aOLp+zfU0yAadLOnTt37dqVUsqybMeOHcWz1qxZs3Llynfeeadv377XXOMvtxzuShxKDkOeX4ezX//615MmTXr44YeLJ+7fU0yAaVKvXr1WrlyZUlq5cuUxxxzTcIGuXbt+4Qtf+PWvf33Ih8a+2euh5DDk+XUYevbZZ2+66aa5c+fm73cL9u8pJsA0aeTIkbNmzdqxY8e3vvWt888/v3jWpz71qerq6k2bNk2aNOnMM8+MGiHNVOJQchjy/Do8/eAHP/jqV786f/78j3zkI/Vm7edTrKamJoPGrFmz5qKLLiovLz/33HNXrFiRT/zEJz6RZdmsWbP69+/fsWPHYcOGvfXWW6HD5I+kPz6BNj9ejR5KDgeNHi/Pr8NTvR8Jyyfu91OspqbGWdAAcKg5CxoAYggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDOynJ5988uSTT27Xrl2/fv2eeuqpRpdp6u/dNmf9hT+I27p162OOOeazn/1s/tv+SiyfX6j3i/Lh8CTAwP6oqan5y7/8ywceeGDVqlVf+cpXrr322kWLFh3wreS/M2j37t1vvfXWqaeeOm7cuObcqql/DcBhRYCB/TFx4sR77rlnzJgxlZWVl1xyyRe/+MUHHnggn7V69eqRI0d26dJl+vTpheUbnbhkyZILLrigoqKiX79+TzzxRInNlZeX33jjjS+99FJ+dejQoWVlZW3atOnXr98LL7yQ3nv7W/z/lNK6devyEV522WXr168/kPcf3jcBBvbHf//3f1966aWFq5deeukvf/nL/PIdd9xx3XXX1dbWvvzyy4UFGp04duzY22+/fdWqVRMnTpw1a1aJzW3dunXevHnDhg3Lrz733HNZlm3btu2WW27527/925RS9t7vVS6+1V133XXWWWf93//936mnnvrFL37x/d5nOKD8Lmhgf5SXl69bt65du3b51e3bt3fp0mXr1q0ppWOOOeb3v/99x44d165de+SRR+ZRbHTiqaeeeskll1x33XW9e/duuInir4qPOOKI66+//v777+/cuXPxMtu2bevUqdPOnTvz5fPVFi707t27pqama9euK1euHDhw4OLFiw/S3oB95XdBA/upV69e7777buHqqlWrCn8Gdc2aNeXl5SmlqqqqwgKNTly4cGGrVq3OO++8s88++z//8z8bbqXwp2Muv/zyQYMGFer7+uuvX3HFFccff3xVVVX+h9AbtXLlyvwmVVVVpU/ggkNPgIH9ce655xaf6zRv3ryPfexj+eWjjz568+bNKaW6urrCAo1O7Ny583333feHP/xhwoQJV1xxRYnN/du//dvkyZMLn3KPHTv2tNNOe/7554vX1lCPHj3yfyWsXr26R48e+3of4aASYGB/3Hnnnffdd9/8+fM3bNgwf/78+++//84778xnjRo1as6cOZs3b77nnnsKyzc68aqrrnriiSe2bNlSVVV1/PHHl9hc+/btH3vssc997nPLli1LKa1ateriiy9u3779zTffnFLavXt3Sumkk07auHFj8a3GjBnz9a9/fePGjV//+teLv7GGw0JNTc0B+2vFwIfJM888079//yOOOOLkk0/+93//98L0/ITnysrK73//++m9j5EbnTh79uzTTz+9oqJi+PDhS5Ysqbf+9Md/rD7Lsurq6iFDhmzZsmXGjBlVVVUnnXTS9OnTe/To8c4772RZtmDBggsuuKD4hnV1dZdccknnzp0vueSSurq6g7APYD/V1NQ4CQsADjUnYQFADAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAARok1JatGhR9DAA4MPl/wMfZ5SrUMFeTQAAAABJRU5ErkJggg=="/>
+</div>
+</article>
+<article id="IDX22" aria-label="Association Statistics">
+<h1 class="contentitem toc">Association Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Association Statistics">
+<caption aria-label="Association Statistics"></caption>
+<colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Association of Predicted Probabilities and Observed Responses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Percent Concordant</th>
+<td class="r data">29.1</td>
+<th class="rowheader" scope="row">Somers&apos; D</th>
+<td class="r data">0.110</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Discordant</th>
+<td class="r data">18.1</td>
+<th class="rowheader" scope="row">Gamma</th>
+<td class="r data">0.232</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Tied</th>
+<td class="r data">52.8</td>
+<th class="rowheader" scope="row">Tau-a</th>
+<td class="r data">0.040</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Pairs</th>
+<td class="r data">45076</td>
+<th class="rowheader" scope="row">c</th>
+<td class="r data">0.555</td>
+</tr>
+</tbody>
+</table>
+</article>
+<section id="IDX23">
+<h1 class="contentfolder toc">Odds Ratios</h1>
+<article aria-label="Wald Limits">
+<h1 class="contentitem toc">Wald Limits</h1>
+<table class="table" style="border-spacing: 0" aria-label="Odds Ratios CL=Wald">
+<caption aria-label="Odds Ratios CL=Wald"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Odds Ratio Estimates and Wald Confidence Intervals</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Odds Ratio</th>
+<th class="r b header" scope="col">Estimate</th>
+<th class="c b header" colspan="2" scope="colgroup">95% Confidence Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban Rural vs Urban</th>
+<td class="r data">0.623</td>
+<td class="r data">0.408</td>
+<td class="r data">0.952</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX24" aria-label="Wald Plots">
+<h1 class="contentitem toc">Wald Plots</h1>
+<div class="c">
+<img style="height: 480px; width: 640px" alt="Plot of Odds Ratios with 95% Wald Confidence Limits" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAHgCAIAAAC6s0uzAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAfoklEQVR4nO3deZgU9Z348e9wCAMDA6OAYETc1cewiAcqYoTI5RFBlKxGzRKfuIfHBt1DiUc0RuNPklU28Uk2kawLCQGiJEFAQ1yJWRV342aSmME1atSNwMIAAsN9Q/3+qMd+OnM0AwIfRl+vx8enu6q66ttV3f2mu2tmympqahIAcGi1SSmdcsop0cMAgA+RRYsWtYoeAwB8GAkwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAaammTp06aNCgioqKioqKQYMGfe973yuxcFlZWVlZ2b7OKrF8Qffu3YcOHfrkk0/u2+hTGjx48JAhQ/b1VvunxLaaefcffPDB3r17l5eXDx48uPhPqNXbG4Xpb7/99tlnn92xY8fzzjtvyZIl+cSf//znF110UaPr79mzZ1lZ2R/+8IeU0q5du9q3b19WVta6destW7aklBYvXlxWVtazZ88SI9zvQzx37txhw4ZVVlZ26NBh4MCB3/zmN3fs2FFiQ3v14osv9u/fv02bNscff3w6EDv/4CkxgH19fB7Kx/MHR01NTQYtzfXXX9/wwTx+/Pimls8X2NdZJZZv6Nvf/nZzbli4OmjQoMGDBzd/u+9H8bbqDaM5d3/KlCnF9/Soo45asWJF8c0LCjfJQzt79uyU0qWXXppl2Z49e84666zf/va3jW5i1KhRKaW5c+dmWVYc+JdeeinLsvzfNxdddFGJQe7fIb7nnnsaHsqRI0eW3iGl9e3bN1/PZz/72azkgd7Xx94BV2IA+/r4LPEYo1E1NTUCTMszd+7clNIRRxwxadKk5cuX19bWTpo0qW3btimlp556qtGbHPAA55f37NlTW1t7yy23pJT+5E/+pPk3DLQfAc7/YunkyZPXrVs3bty4lNLtt99e+uYdO3ZMKW3dujWl1KVLlyzLpk+ffs011zS1ibvvvjuldP/992dZNnXq1JRSmzZtUkqPPPJIlmUPPPBA8Uabc7+aM+s//uM/8g39y7/8y4YNG5YtWzZ37twhQ4bMmjWrxIb2qlWrVimlxYsX73XJ8IfEQRpA+P1qEQSYFukTn/hESumee+4pnviFL3whpTRq1KjClMmTJ3fr1u3oo4/+7ne/W+8VoalZv//970ePHl1VVVVVVXXBBRc8++yzDbfe8MVl/fr1KaX27dvnVxcuXDh27NiuXbt26dLlk5/8ZG1tbdbYO8V665kyZcqJJ57Ytm3bE0888Xvf+15heukhLVu2rKysrLKycseOHVmWPf744yml2bNnZ1m2bdu2ioqKsrKy5cuX19tow2HMnDnz5JNP7tix49ChQ//3f/+33l3u0KFDSmnLli1ZluWfEp966qlN7Y1cZWVlfpOUUteuXbdt2/bRj360RJPmzJmTUrrqqquyLLv55ptTSpdeemlK6YYbbsiy7Oqrr04pPfbYY03t3oYjKXH0C8aOHZtSmjBhQlOjypo+Lk3tt3q7d58G9uqrr15++eVHHXXU6NGjX3nllb1uK/eLX/ziwgsv7Ny5c5cuXYYPH/7MM8+UXluxZv6rJb88Y8aMP/uzPzv22GNnzJhxxx139OzZ87jjjnvhhRfqLd/wMdacp9WHkADTIh155JEppbfeeqt44ptvvplS6tatW371Zz/7WeEloHXr1sWvJiVmDRgwoPi1o0+fPg23Xu81a/Xq1XfddVdxk4477rjilfz5n/95trcAP/XUU/UWePrpp5s5pDPPPDOllL/s5un6h3/4hyzL5s+fn1I666yzspIvjqmBCy64oN4mTjjhhJTSI488snHjxsmTJ6eUKioqivdGeXn5sGHDnn/++cJN8o+U838QjBkz5qGHHvr85z9f4pjm3xP369cvy7L8q8T8c45BgwZlWXbyySenlF5//fWmdm+9/VniEBfr3r17SumNN95oalQljktT+63e7m3+wKqrq9u3b1+Y27Fjx+rq6tLbyrLsxRdfzD/7KTjnnHNKr61YU3smayzAjTrjjDPqLV9vgax5T6sPIQGmRco/nNy6dWvxxPzNVps2bfKrI0aMSCnddtttdXV1Dz/8cPGrSYlZ+fu2f/qnf1q6dOmUKVNuvfXWhltv9GWodevW8+bNyxf4x3/8x29/+9sbNmx46aWXUkpVVVXFN6y3nvzyueeem1K6++67169ff9ttt6WUhgwZ0swhffnLX07vff+dv9Ll0b3xxhtTSl/+8pezxl5M6w3j6quvXr169Y9+9KP8xbreJiZOnFjv/rZt2zafddJJJ+WHI98Jzz33XD797bffHjx4cMeOHYcMGfKb3/zmhBNOqK6uHjhwYIcOHT7+8Y83+la4W7dubdu23bZtW6dOnTp16rRz584OHTp07Nhx69atbdu27dChw+7du5u5e0sc4mL5yPN39o0qcVzydd5www1r166tt99KHOgSAxs5cmRKadq0aVu3bp0xY0ZKafTo0Xvd1tChQ1NK48aNW7Nmzeuvvz506ND88/MSayvW1J7JGnvMTJw48eWXX84vf/WrX/3Vr36Vij74KfEYa87T6kNIgGmRunXrlhq8A37rrbdSSt27dy9eZu3atfnV4leEErO+9rWv5V/gHX300d///vcb3XpqoFevXr/4xS8KC2zevPnuu+/u379//j1o6fLll7t27ZpSWrduXZZla9euLe7KXoeUn7LUu3fvjRs3tm7dunPnzm3atNm0adOxxx6b3jvLcq/D2L59e5ZlhbN/621i165d9913X+/evSsrK//iL/6ieD8X7vJ9992XUhoxYkTDEd56663//M//fOGFF6Y/Pi2rnnyBPDB55wYOHJhS+uEPf5jeeyvczN1b4hAXyz9KKfEOuMRxyde5Z8+ehvutxIEuMbB8MMWOPPLIvW4r/3Zg1apV+dWtW7fu2rWr9NqKNbVnsiYeM7t37270clPL55rztPoQEmBapDFjxqSU7r333uKJX/rSl4pf2Tt37lx46cz++BWhxKwsy377299eddVV+ceDd9xxR8OtFy//3HPPlZeXp5S++93vFha44oor6r32Nbqh4qv5C31dXV2WZWvWrKn3crnXIeU/7vLggw8W/v/QQw+llI477riG2yoxjIZXG1q4cGFKafjw4fWmb9iwIaXUoUOHetMXL17ct2/f7du356koPi2rnjvvvDOllB/cm2++Ocuy6667rjAl/zI4a97uLX2ICy6++OKU0i233NLUnS1xXErstxKzSgws3z/FysrK9rrC/FYrV67Mr27bti0PcIm1FStxuJu6R/t6ObfXx/CHkADTIuVfpLVr1+7hhx+ura1dsWLFww8/3K5du5TSz372s3yZ/MPDu+66q66urvAJ6l5nTZgw4fHHH9+4cWP+cy+dOnVquPV6Ly7PPPNMu3bt2rVrV3gTnCd5zpw5+XlhhYXzV5/Cz+EUzxo8eHA+pA0bNtx6662p6KPO5gwp/+q3qqqqa9eu27dvz892SSnddNNNDbdVYhgNr+buvPPOb3zjGytWrHjzzTfPOOOMlNI3vvGNLMtuuOGG73znO8uWLaurq/v85z+fUurbt2+9244bN27mzJnZe59Dbt68OaXUtWvXhvcif++bf6OZ/4PmW9/6VmFKfjp0id3bzENc7Cc/+UlKqXXr1hMnTnz33XeXLVs2Z86c4rOgSxyXEvutxKwSA8s/TH7ooYcKeW7qoDS8Vf4R9BtvvDFixIh88CXWVmLNTc3a18v1HmPNeQx/CAkwLVX+cl/PbbfdVljg6aefLkyvd7ZLiVn1TvAZMGBAw003fM168skn27Zte/TRRy9dujTLsj59+tQbWH6Kcv7DPOm9Hw8tXk+Jk32aM6Rnn302n3vllVdmWXbVVVflVxcsWNBwzCWG0ei9y7LsT//0T4vH0L9//23btmVZ1qtXr3rDnjZtWvENX3755bPOOiv/7HT06NHpvdOyLrvssob3Ij+/Ope/Lv3Xf/1XYUr+A8Eldm/xyEsc4nr+7u/+LjUwdOjQvR6XEvutxKwSA3vhhRfqnU5VGEaJFTa8Vf5ZfYm1FWt43xu9F/t6ud5jrDmP4Q8hAaYFe+yxxz72sY916NChQ4cO55xzzg9+8IN6C0yZMqVHjx69evWaOXNmvZewpmYtWLBg+PDhlZWVXbt2vfDCC3/3u9813G69VeV++MMftm7d+owzztiyZcvs2bO7d+/ep0+fRx99NH/pyb+u/uUvfzlgwIC2bdvmZ4E2HFLhx12KP9BuzpB27tyZf1g6derULMumTZuWUurcuXNepnrbKj2MRu/dggULRowYUVlZ2b1797/6q79699138+nPP//8mDFjevXqVVFRMXDgwMJpaAXnn3/+z3/+8/xy4bSspk7Cyt775rJdu3Y7d+7MsmzTpk35d4etWrXavHlzvkxTu7eZh7ih6dOnn3POOfkDacCAAQ8++GDxaVlNHZcS+630Li0xsIULFw4fPrxjx45du3YdNmxY4QeKSq/wxRdfHDlyZEVFRWVl5cc//vHCPxGaWluxgxTgeo+x5jyGP4RqamrKampqCv9aAQAOgUWLFvld0AAQQIABIIAAA0AAAQaAAAIMAAEEGAACCDAABBBgAAjQJnoAHDDzfvpM7YoV0aMAIPU6uscln7iw9DIC/MFRu2LF9ddec7C3snHjxk6dOh3srXAATZ467RA8MDhQPMValqaO1+Sp0/Z6Wx9Bs282bdoUPQT4IPMUa1nez/ESYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAAB9iHAZWVlZWVlbdq0Oe2006qrq/djY2VlZc2Z1XCxEjds/qYP3uD39eYH4w6WsOjR+w/eyonisEJLt2/vgLMs27Zt20033XTdddcdpAEdPC168O/Hokf/X/QQOPAcVmjp9vkj6DZt2nz6059+4403UmPv6srKyr75zW+ef/75KaWhQ4fmbzpPOOGEefPm7euGileVUvrXf/3XY4899pxzznnnnXcaXXlZWdmUKVP69OnTt2/f7du3H9TBv/vuu8ccc8zOnTtTSrt27erdu/fq1atnzpz50Y9+tH379v369XviiSdC7uAHxk9eXDLwmic6fXzqwGue+MmLS6KHA3Dg7XOAd+3aNW3atAEDBjS1wPr16xcsWJBSeu6557Is27Fjx8yZMz/3uc/tx+AKq0opvfrqq6+++urw4cNvuummpla+aNGi6urqe++996677jqog+/WrduZZ545f/78lNJPf/rTM88886ijjho/fvzkyZPr6uomTpw4a9askDv4wfCTF5eM/vunq3/37qYtO6t/9+7ov39ag4EPoJqamqx5Cjc5++yz33777XxK8dz8/+vXr8+nvPbaa5dffnmfPn3Ky8sLc0usvMSqCnPXrVvXuXPn0ivfvXt3ww0d8MH/+Mc/vuyyy7IsGzt27Lx587Is+853vnPUUUddffXV+foP8R3MsuyRKd9rODHLsu+f3b7R6ftn+fLlB3BtjTrrM7PTGZOL/zvrM7MP9kZbnOYf1qYeGByeDsFTjAOoqeO11+ddTU1Nm32qdZZlr7322o033lhZWZlP2bNnT6tWrXbs2FFYpnPnzvmFsWPHjhs3btKkST169Gjfvn3pNXfp0mX79u3t2rXbunVrVVVVvVUV7N69+4gjjii98latGn9bf2AHP3r06PHjx7/22mvV1dX5+92/+Zu/+fSnP/2jH/3ohhtuGDNmzPjx4w/xHUwp1dbWNjp9+qDypm5yGHpl11dT+qO7/Mrvlrasu3BoNHW438+SHA4cr5al4fHq1KlTs265T++A8wu/+tWvRowYsWHDhm7duj3++ONr16699tprU4O3iVVVVb/5zW9WrlyZn/S0Z8+e1PQ74Msuu+ynP/3prl27fvzjH3/yk5/MGrxlvP3229evXz9hwoRPfepTe115ww0djMGPHz++X79+t9xyS371yiuvnD179ubNm6urq6uqqg7xHcy8A/6Q8Q74g8o74Jbl/bwD3p8AZ1n2/PPPX3zxxY8++mi3bt0+8pGP5GcJ1VtmxowZVVVVJ5100vTp03v06LF06dISAV68ePF5551XUVExbNiwJUuWZA369Mgjj/Tq1WvIkCFLly7d68pLBPgADj7/caZXXnklvzp79uzTTz+9vLz8xBNPnDVr1iG+g9kHKMBPLVxcL8BPLVx8sDfa4gjwB5UAtyzvJ8BlNTU1p5xyyj693ebwNHnqtOuvvabh9OmDyse9tPVAbaW2trZnz54Ham1N+cmLS+79zq9fe2dd3z5d7rnujFGDex/sLbY4zT+sTT0wODwdmqcYB0pTx2uvz7tFixbt23fAB0TDXzqRFZ0kxQF3yl+3vFOmRw3uLbqltcTDChQLCLDcHmKn/PUXoofAgeewQkvnd0EDQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABBAgAEggAADQAABBoAAAgwAAQQYAAIIMAAEEGAACCDAABCgTfQAOGA6VVRMnjotehQcjjww4BDr1KnjXpcR4A+OT1/xyUOwlclTp11/7TWHYEMcKA5Zy+J4tSzv53j5CBoAAggwAAQQYAAIIMAAEECAASBAWU1NzSmnnBI9DAD4EFm0aJF3wAAQQIABIIAAA0AAAaZJdXV1o0aNqqysHDVqVF1dXfGssj8WNUKKLV++fMKECY0ejhKHkigljpfn1+Fpzpw5Z5xxRkVFxbnnnvs///M/xbP27ykmwDTpS1/60umnn7506dLTTjvt3nvvrTc3KxIyPOrp37//mjVrGp1V+lASosTxSp5fh6Vp06Z97WtfW7ly5ZVXXvmZz3ymeNb+PcWcBU2TTjjhhIULF/bs2XP58uXnnXfem2++WZhVVlbmdeHw1OihKXEoidXo8fL8Osxt2rSpZ8+eGzduLEzZj6eYs6Appba2tnv37imlHj161NbWFs+qqqrq0aNHZWXlmDFjlixZEjRAmqvEoeQw5Pl1mJs3b97o0aOLp+zfU0yAadLOnTt37dqVUsqybMeOHcWz1qxZs3Llynfeeadv377XXOMvtxzuShxKDkOeX4ezX//615MmTXr44YeLJ+7fU0yAaVKvXr1WrlyZUlq5cuUxxxzTcIGuXbt+4Qtf+PWvf33Ih8a+2euh5DDk+XUYevbZZ2+66aa5c+fm73cL9u8pJsA0aeTIkbNmzdqxY8e3vvWt888/v3jWpz71qerq6k2bNk2aNOnMM8+MGiHNVOJQchjy/Do8/eAHP/jqV786f/78j3zkI/Vm7edTrKamJoPGrFmz5qKLLiovLz/33HNXrFiRT/zEJz6RZdmsWbP69+/fsWPHYcOGvfXWW6HD5I+kPz6BNj9ejR5KDgeNHi/Pr8NTvR8Jyyfu91OspqbGWdAAcKg5CxoAYggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDOynJ5988uSTT27Xrl2/fv2eeuqpRpdp6u/dNmf9hT+I27p162OOOeazn/1s/tv+SiyfX6j3i/Lh8CTAwP6oqan5y7/8ywceeGDVqlVf+cpXrr322kWLFh3wreS/M2j37t1vvfXWqaeeOm7cuObcqql/DcBhRYCB/TFx4sR77rlnzJgxlZWVl1xyyRe/+MUHHnggn7V69eqRI0d26dJl+vTpheUbnbhkyZILLrigoqKiX79+TzzxRInNlZeX33jjjS+99FJ+dejQoWVlZW3atOnXr98LL7yQ3nv7W/z/lNK6devyEV522WXr168/kPcf3jcBBvbHf//3f1966aWFq5deeukvf/nL/PIdd9xx3XXX1dbWvvzyy4UFGp04duzY22+/fdWqVRMnTpw1a1aJzW3dunXevHnDhg3Lrz733HNZlm3btu2WW27527/925RS9t7vVS6+1V133XXWWWf93//936mnnvrFL37x/d5nOKD8Lmhgf5SXl69bt65du3b51e3bt3fp0mXr1q0ppWOOOeb3v/99x44d165de+SRR+ZRbHTiqaeeeskll1x33XW9e/duuInir4qPOOKI66+//v777+/cuXPxMtu2bevUqdPOnTvz5fPVFi707t27pqama9euK1euHDhw4OLFiw/S3oB95XdBA/upV69e7777buHqqlWrCn8Gdc2aNeXl5SmlqqqqwgKNTly4cGGrVq3OO++8s88++z//8z8bbqXwp2Muv/zyQYMGFer7+uuvX3HFFccff3xVVVX+h9AbtXLlyvwmVVVVpU/ggkNPgIH9ce655xaf6zRv3ryPfexj+eWjjz568+bNKaW6urrCAo1O7Ny583333feHP/xhwoQJV1xxRYnN/du//dvkyZMLn3KPHTv2tNNOe/7554vX1lCPHj3yfyWsXr26R48e+3of4aASYGB/3Hnnnffdd9/8+fM3bNgwf/78+++//84778xnjRo1as6cOZs3b77nnnsKyzc68aqrrnriiSe2bNlSVVV1/PHHl9hc+/btH3vssc997nPLli1LKa1ateriiy9u3779zTffnFLavXt3Sumkk07auHFj8a3GjBnz9a9/fePGjV//+teLv7GGw0JNTc0B+2vFwIfJM888079//yOOOOLkk0/+93//98L0/ITnysrK73//++m9j5EbnTh79uzTTz+9oqJi+PDhS5Ysqbf+9Md/rD7Lsurq6iFDhmzZsmXGjBlVVVUnnXTS9OnTe/To8c4772RZtmDBggsuuKD4hnV1dZdccknnzp0vueSSurq6g7APYD/V1NQ4CQsADjUnYQFADAEGgAACDAABBBgAAggwAAQQYAAIIMAAEECAASCAAANAAAEGgAACDAABBBgAAggwAARok1JatGhR9DAA4MPl/wMfZ5SrUMFeTQAAAABJRU5ErkJggg=="/>
+</div>
+</article>
+</section>
+</section>
+<p class="usertext"><span class="c" style="font-size: 14pt; font-weight: bold">Adjusted Logistic Regression Results</span>The adjusted model evaluates the association between residence andscreening completion after controlling for age, insurance status,annual wellness visits, primary care provider assignment,and reminder status.</p>
+<section data-name="Logistic" data-sec-type="proc">
+<hr class="pagebreak"/>
+<div id="IDX25" class="systitleandfootercontainer" style="border-spacing: 1px">
+<p><span class="c systemtitle">Adjusted Logistic Regression</span> </p>
+</div>
+<div class="proc_title_group">
+<p class="c proctitle">The LOGISTIC Procedure</p>
+</div>
+<h1 class="contentprocname toc">The Logistic Procedure</h1>
+<article aria-label="Model Information">
+<h1 class="contentitem toc">Model Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Model Information">
+<caption aria-label="Model Information"></caption>
+<colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Model Information</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Data Set</th>
+<td class="data">FINAL.BC</td>
+<td class="data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Response Variable</th>
+<td class="data">Up_To_Date_Screening</td>
+<td class="data">Up_To_Date_Screening</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Response Levels</th>
+<td class="data">2</td>
+<td class="data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Model</th>
+<td class="data">binary logit</td>
+<td class="data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Optimization Technique</th>
+<td class="data">Fisher&apos;s scoring</td>
+<td class="data">&#160;</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX26" aria-label="Observations Summary">
+<h1 class="contentitem toc">Observations Summary</h1>
+<table class="table" style="border-spacing: 0" aria-label="Observations Summary">
+<caption aria-label="Observations Summary"></caption>
+<colgroup><col/><col/></colgroup>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Read</th>
+<td class="r data">500</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Used</th>
+<td class="r data">500</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX27" aria-label="Response Profile">
+<h1 class="contentitem toc">Response Profile</h1>
+<table class="table" style="border-spacing: 0" aria-label="Response Profile">
+<caption aria-label="Response Profile"></caption>
+<colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Response Profile</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">Ordered<br/>Value</th>
+<th class="b header" scope="col">Up_To_Date_Screening</th>
+<th class="r b header" scope="col">Total<br/>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="data">Yes</td>
+<td class="r data">382</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="data">No</td>
+<td class="r data">118</td>
+</tr>
+</tbody>
+</table>
+<div class="proc_note_group">
+<p class="c proctitle">Probability modeled is Up_To_Date_Screening=&apos;Yes&apos;.</p>
+</div>
+</article>
+<article id="IDX28" aria-label="Class Level Information">
+<h1 class="contentitem toc">Class Level Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Class Level Information">
+<caption aria-label="Class Level Information"></caption>
+<colgroup><col/><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Class Level Information</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Class</th>
+<th class="b header" scope="col">Value</th>
+<th class="c b header" colspan="3" scope="colgroup">Design Variables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+<td class="r data">&#160;</td>
+<td class="r data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&#160;</th>
+<th class="rowheader" scope="row">Urban</th>
+<td class="r data">0</td>
+<td class="r data">&#160;</td>
+<td class="r data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<th class="rowheader" scope="row">Commercial</th>
+<td class="r data">0</td>
+<td class="r data">0</td>
+<td class="r data">0</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&#160;</th>
+<th class="rowheader" scope="row">Medicaid</th>
+<td class="r data">1</td>
+<td class="r data">0</td>
+<td class="r data">0</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&#160;</th>
+<th class="rowheader" scope="row">Medicare</th>
+<td class="r data">0</td>
+<td class="r data">1</td>
+<td class="r data">0</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&#160;</th>
+<th class="rowheader" scope="row">Uninsured</th>
+<td class="r data">0</td>
+<td class="r data">0</td>
+<td class="r data">1</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Annual_Wellness_Visit</th>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">0</td>
+<td class="r data">&#160;</td>
+<td class="r data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&#160;</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">&#160;</td>
+<td class="r data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">PCP_Assigned</th>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">0</td>
+<td class="r data">&#160;</td>
+<td class="r data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&#160;</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">&#160;</td>
+<td class="r data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Reminder_Sent</th>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">0</td>
+<td class="r data">&#160;</td>
+<td class="r data">&#160;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&#160;</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">&#160;</td>
+<td class="r data">&#160;</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX29" aria-label="Convergence Status">
+<h1 class="contentitem toc">Convergence Status</h1>
+<table class="table" style="border-spacing: 0" aria-label="Convergence Status">
+<caption aria-label="Convergence Status"></caption>
+<colgroup><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" scope="col">Model Convergence Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="c data">Convergence criterion (GCONV=1E-8) satisfied.</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX30" aria-label="Fit Statistics">
+<h1 class="contentitem toc">Fit Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Fit Statistics">
+<caption aria-label="Fit Statistics"></caption>
+<colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Model Fit Statistics</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Criterion</th>
+<th class="r b header" scope="col">Intercept Only</th>
+<th class="r b header" scope="col">Intercept and Covariates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">AIC</th>
+<td class="r data">548.425</td>
+<td class="r data">547.600</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">SC</th>
+<td class="r data">552.640</td>
+<td class="r data">585.532</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">-2 Log L</th>
+<td class="r data">546.425</td>
+<td class="r data">529.600</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX31" aria-label="Global Tests">
+<h1 class="contentitem toc">Global Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Global Tests">
+<caption aria-label="Global Tests"></caption>
+<colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Testing Global Null Hypothesis: BETA=0</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Test</th>
+<th class="r b header" scope="col">Chi-Square</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Likelihood Ratio</th>
+<td class="r data">16.8247</td>
+<td class="r data">8</td>
+<td class="r data">0.0320</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Score</th>
+<td class="r data">16.9178</td>
+<td class="r data">8</td>
+<td class="r data">0.0310</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Wald</th>
+<td class="r data">16.2831</td>
+<td class="r data">8</td>
+<td class="r data">0.0385</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX32" aria-label="Type 3 Tests">
+<h1 class="contentitem toc">Type 3 Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Type 3 Tests">
+<caption aria-label="Type 3 Tests"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Type 3 Analysis of Effects</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Wald<br/>Chi-Square</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Age</th>
+<td class="r data">1</td>
+<td class="r data">0.3681</td>
+<td class="r data">0.5440</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<td class="r data">1</td>
+<td class="r data">5.6838</td>
+<td class="r data">0.0171</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<td class="r data">3</td>
+<td class="r data">5.0568</td>
+<td class="r data">0.1677</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Annual_Wellness_Visi</th>
+<td class="r data">1</td>
+<td class="r data">3.5122</td>
+<td class="r data">0.0609</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">PCP_Assigned</th>
+<td class="r data">1</td>
+<td class="r data">0.9728</td>
+<td class="r data">0.3240</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Reminder_Sent</th>
+<td class="r data">1</td>
+<td class="r data">1.8167</td>
+<td class="r data">0.1777</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX33" aria-label="Parameter Estimates">
+<h1 class="contentitem toc">Parameter Estimates</h1>
+<table class="table" style="border-spacing: 0" aria-label="Parameter Estimates">
+<caption aria-label="Parameter Estimates"></caption>
+<colgroup><col/><col/></colgroup><colgroup><col/><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="7" scope="colgroup">Analysis of Maximum Likelihood Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Parameter</th>
+<th class="b header" scope="col"> &#160;</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Estimate</th>
+<th class="r b header" scope="col">Standard<br/>Error</th>
+<th class="r b header" scope="col">Wald<br/>Chi-Square</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Intercept</th>
+<th class="rowheader" scope="row">&#160;</th>
+<td class="r data">1</td>
+<td class="r data">1.7562</td>
+<td class="r data">0.7390</td>
+<td class="r data">5.6473</td>
+<td class="r data">0.0175</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Age</th>
+<th class="rowheader" scope="row">&#160;</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.00633</td>
+<td class="r data">0.0104</td>
+<td class="r data">0.3681</td>
+<td class="r data">0.5440</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.5258</td>
+<td class="r data">0.2206</td>
+<td class="r data">5.6838</td>
+<td class="r data">0.0171</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<th class="rowheader" scope="row">Medicaid</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.5345</td>
+<td class="r data">0.2838</td>
+<td class="r data">3.5474</td>
+<td class="r data">0.0596</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<th class="rowheader" scope="row">Medicare</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.1751</td>
+<td class="r data">0.2581</td>
+<td class="r data">0.4599</td>
+<td class="r data">0.4977</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<th class="rowheader" scope="row">Uninsured</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.7361</td>
+<td class="r data">0.4729</td>
+<td class="r data">2.4233</td>
+<td class="r data">0.1195</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Annual_Wellness_Visi</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">0.4220</td>
+<td class="r data">0.2252</td>
+<td class="r data">3.5122</td>
+<td class="r data">0.0609</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">PCP_Assigned</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.3816</td>
+<td class="r data">0.3869</td>
+<td class="r data">0.9728</td>
+<td class="r data">0.3240</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Reminder_Sent</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">0.3232</td>
+<td class="r data">0.2398</td>
+<td class="r data">1.8167</td>
+<td class="r data">0.1777</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX34" aria-label="Odds Ratios">
+<h1 class="contentitem toc">Odds Ratios</h1>
+<table class="table" style="border-spacing: 0" aria-label="Odds Ratios">
+<caption aria-label="Odds Ratios"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Odds Ratio Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">Point Estimate</th>
+<th class="c b header" colspan="2" scope="colgroup">95% Wald<br/>Confidence Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Age</th>
+<td class="r data">0.994</td>
+<td class="r data">0.974</td>
+<td class="r data">1.014</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban          Rural vs Urban</th>
+<td class="r data">0.591</td>
+<td class="r data">0.384</td>
+<td class="r data">0.911</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance            Medicaid  vs Commercial</th>
+<td class="r data">0.586</td>
+<td class="r data">0.336</td>
+<td class="r data">1.022</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance            Medicare  vs Commercial</th>
+<td class="r data">0.839</td>
+<td class="r data">0.506</td>
+<td class="r data">1.392</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance            Uninsured vs Commercial</th>
+<td class="r data">0.479</td>
+<td class="r data">0.190</td>
+<td class="r data">1.210</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Annual_Wellness_Visi Yes vs No</th>
+<td class="r data">1.525</td>
+<td class="r data">0.981</td>
+<td class="r data">2.371</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">PCP_Assigned         Yes vs No</th>
+<td class="r data">0.683</td>
+<td class="r data">0.320</td>
+<td class="r data">1.457</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Reminder_Sent        Yes vs No</th>
+<td class="r data">1.381</td>
+<td class="r data">0.863</td>
+<td class="r data">2.210</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX35" aria-label="Association Statistics">
+<h1 class="contentitem toc">Association Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Association Statistics">
+<caption aria-label="Association Statistics"></caption>
+<colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Association of Predicted Probabilities and Observed Responses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Percent Concordant</th>
+<td class="r data">62.6</td>
+<th class="rowheader" scope="row">Somers&apos; D</th>
+<td class="r data">0.253</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Discordant</th>
+<td class="r data">37.3</td>
+<th class="rowheader" scope="row">Gamma</th>
+<td class="r data">0.253</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Tied</th>
+<td class="r data">0.1</td>
+<th class="rowheader" scope="row">Tau-a</th>
+<td class="r data">0.091</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Pairs</th>
+<td class="r data">45076</td>
+<th class="rowheader" scope="row">c</th>
+<td class="r data">0.626</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<p class="usertext"><span class="c" style="font-size: 14pt; font-weight: bold">Interpretation of Findings</span>The crude logistic regression analysis showed that rural patients had significantly lower odds of being up-to-date on breast cancer screening compared to urban patients. After adjusting for age, insurance status, annual wellness visits, primary care provider assignment, and reminder status, rural residence remained a significant predictor of lower screening completion. These findings suggest that screening disparities exist between rural and urban patients and are not fully explained by the healthcare access variables included in this analysis.</p>
+<p class="usertext"><span class="c" style="font-size: 14pt; font-weight: bold">Analytics Summary</span>This analysis identified a meaningful disparity in breast cancer screening completion between rural and urban patients. Rural patients were less likely to be current with recommended screening guidelines, even after adjustment for demographic and access-to-care factors. These findings suggest that additional barriers may affect screening participation among rural populations and support the need for targeted quality improvement efforts aimed at increasing screening access and reducing disparities.</p>
+</div>
+</body>
+</html>
