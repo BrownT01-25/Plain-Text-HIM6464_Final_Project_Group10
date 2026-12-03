@@ -1,0 +1,420 @@
+ 
+ 1          OPTIONS NONOTES NOSTIMER NOSOURCE NOSYNTAXCHECK;
+ NOTE: ODS statements in the SAS Studio environment may disable some output features.
+ 69         
+ 70         /*************************************************************************/
+ 71         /* HIM 6464C Final Project                                               */
+ 72         /* Evidence-Based Quality Improvement Analytics Project                  */
+ 73         /* Group Members:                                                        */
+ 74         /* Bryan Rabindranauth                                                   */
+ 75         /* Ayanna Williams                               */
+ 76         /* Taylor Brown                                                                     */
+ 77         /* Research Question:                                                    */
+ 78         /* How does breast cancer screening completion differ between urban      */
+ 79         /* and rural patients, and to what extent do age, insurance status,      */
+ 80         /* and access to care influence screening rates?                         */
+ 81         /*************************************************************************/
+ 82         
+ 83         /*************************************************************************/
+ 84         /* LIBNAME                                                               */
+ 85         /*************************************************************************/
+ 86         
+ 87         libname final "/home/u64549488/sasuser.v94";
+ NOTE: Libref FINAL refers to the same physical library as _TEMP0.
+ NOTE: Libref FINAL was successfully assigned as follows: 
+       Engine:        V9 
+       Physical Name: /home/u64549488/sasuser.v94
+ 88         /*************************************************************************/
+ 89         /* ODS SETTINGS */
+ 90         /*************************************************************************/
+ 91         
+ 92         ods escapechar='^';
+ 93         ods graphics on;
+ 94         
+ 95         /*************************************************************************/
+ 96         /* ODS HTML OUTPUT                                                       */
+ 97         /*************************************************************************/
+ 98         
+ 99         ods html path="/home/u64549488/sasuser.v94"
+ 100                 file="Final_Project.html"
+ 101                 style=htmlblue;
+ NOTE: Writing HTML Body file: Final_Project.html
+ 102        
+ 103        title;
+ 104        footnote;
+ 105        
+ 106        /*************************************************************************/
+ 107        /* PART 1: RESEARCH QUESTION                                             */
+ 108        /*************************************************************************/
+ 109        
+ 110        ods text="
+ 111        ^{style [fontweight=bold fontsize=14pt] Research Question}
+ 112        
+ 113        How does breast cancer screening completion differ between urban and rural
+ 114        patients, and to what extent do age, insurance status, and access to care
+ 115        influence screening rates?
+ 116        
+ 117        Hypothesis:
+ 118        
+ 119        Rural patients will be less likely than urban patients to be up-to-date on
+ 120        breast cancer screening after controlling for age, insurance status,
+ 121        annual wellness visits, primary care provider assignment,
+ 122        and screening reminders.
+ 123        ";
+ 124        
+ 125        /*************************************************************************/
+ 126        /* PART 2: DATA MANAGEMENT                                               */
+ 127        /*************************************************************************/
+ 128        
+ 129        ods text="
+ 130        ^{style [fontweight=bold fontsize=14pt] Data Management}
+ 131        
+ 132        The dataset was reviewed for completeness and consistency.
+ 133        Categorical variables were assigned labels and formatted for analysis.
+ 134        Missing values were evaluated prior to statistical modeling.
+ 135        ";
+ 136        
+ 137        /*************************************************************************/
+ 138        /* FORMATS                                                               */
+ 139        /*************************************************************************/
+ 140        
+ 141        proc format;
+ 142        
+ 143        value $ynfmt
+ 144            'Yes'='Yes'
+ 145            'No' ='No';
+ NOTE: Format $YNFMT has been output.
+ 146        
+ 147        value $ru_fmt
+ 148            'Urban'='Urban'
+ 149            'Rural'='Rural';
+ NOTE: Format $RU_FMT has been output.
+ 150        
+ 151        run;
+ 
+ NOTE: PROCEDURE FORMAT used (Total process time):
+       real time           0.00 seconds
+       user cpu time       0.01 seconds
+       system cpu time     0.00 seconds
+       memory              293.04k
+       OS Memory           25504.00k
+       Timestamp           12/03/2026 10:50:22 PM
+       Step Count                        24  Switch Count  2
+       Page Faults                       0
+       Page Reclaims                     54
+       Page Swaps                        0
+       Voluntary Context Switches        13
+       Involuntary Context Switches      0
+       Block Input Operations            0
+       Block Output Operations           56
+       
+ 
+ 152        
+ 153        /*************************************************************************/
+ 154        /* TABLE 1: STUDY POPULATION CHARACTERISTICS                             */
+ 155        /*************************************************************************/
+ 156        
+ 157        title1 "Table 1. Study Population Characteristics";
+ 158        
+ 159        proc freq data=final.bc;
+ NOTE: Data file FINAL.BC.DATA is in a format that is native to another host, or the file encoding does not match the session 
+       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce 
+       performance.
+ 160        
+ 161        tables
+ 162            Race_Ethnicity
+ 163            Insurance
+ 164            Rural_Urban
+ 165            Annual_Wellness_Visit
+ 166            No_Show_History
+ 167            PCP_Assigned
+ 168            Reminder_Sent
+ 169            Up_To_Date_Screening
+ 170            / missing;
+ 171        
+ 172        run;
+ 
+ NOTE: There were 500 observations read from the data set FINAL.BC.
+ NOTE: PROCEDURE FREQ used (Total process time):
+       real time           0.06 seconds
+       user cpu time       0.06 seconds
+       system cpu time     0.01 seconds
+       memory              2673.89k
+       OS Memory           28064.00k
+       Timestamp           12/03/2026 10:50:22 PM
+       Step Count                        25  Switch Count  2
+       Page Faults                       0
+       Page Reclaims                     681
+       Page Swaps                        0
+       Voluntary Context Switches        18
+       Involuntary Context Switches      1
+       Block Input Operations            0
+       Block Output Operations           624
+       
+ 
+ 173        
+ 174        /*************************************************************************/
+ 175        /* AGE SUMMARY                                                           */
+ 176        /*************************************************************************/
+ 177        
+ 178        title1 "Age Summary Statistics";
+ 179        
+ 180        proc means data=final.bc
+ 181            mean median std min max n;
+ NOTE: Data file FINAL.BC.DATA is in a format that is native to another host, or the file encoding does not match the session 
+       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce 
+       performance.
+ 182        
+ 183        var Age;
+ 184        
+ 185        run;
+ 
+ NOTE: There were 500 observations read from the data set FINAL.BC.
+ NOTE: PROCEDURE MEANS used (Total process time):
+       real time           0.02 seconds
+       user cpu time       0.01 seconds
+       system cpu time     0.00 seconds
+       memory              7516.32k
+       OS Memory           34500.00k
+       Timestamp           12/03/2026 10:50:22 PM
+       Step Count                        26  Switch Count  1
+       Page Faults                       0
+       Page Reclaims                     1793
+       Page Swaps                        0
+       Voluntary Context Switches        26
+       Involuntary Context Switches      0
+       Block Input Operations            0
+       Block Output Operations           8
+       
+ 
+ 186        
+ 187        /*************************************************************************/
+ 188        /* FIGURE 1                                                              */
+ 189        /*************************************************************************/
+ 190        
+ 191        title1 "Figure 1. Breast Cancer Screening Completion";
+ 192        
+ 193        proc sgplot data=final.bc;
+ NOTE: Data file FINAL.BC.DATA is in a format that is native to another host, or the file encoding does not match the session 
+       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce 
+       performance.
+ 194        
+ 195        vbar Up_To_Date_Screening /
+ 196             datalabel;
+ 197        
+ 198        xaxis label="Screening Status";
+ 199        
+ 200        yaxis label="Number of Patients";
+ 201        
+ 202        run;
+ 
+ NOTE: PROCEDURE SGPLOT used (Total process time):
+       real time           2.18 seconds
+       user cpu time       0.08 seconds
+       system cpu time     0.01 seconds
+       memory              14746.00k
+       OS Memory           42792.00k
+       Timestamp           12/03/2026 10:50:24 PM
+       Step Count                        27  Switch Count  2
+       Page Faults                       0
+       Page Reclaims                     4432
+       Page Swaps                        0
+       Voluntary Context Switches        370
+       Involuntary Context Switches      2
+       Block Input Operations            0
+       Block Output Operations           640
+       
+ NOTE: There were 500 observations read from the data set FINAL.BC.
+ 
+ 203        
+ 204        /*************************************************************************/
+ 205        /* FIGURE 2                                                              */
+ 206        /*************************************************************************/
+ 207        
+ 208        title1 "Figure 2. Screening Completion by Residence";
+ 209        
+ 210        proc sgplot data=final.bc;
+ NOTE: Data file FINAL.BC.DATA is in a format that is native to another host, or the file encoding does not match the session 
+       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce 
+       performance.
+ 211        
+ 212        vbar Rural_Urban /
+ 213             group=Up_To_Date_Screening
+ 214             groupdisplay=cluster
+ 215             datalabel;
+ 216        
+ 217        xaxis label="Residence";
+ 218        
+ 219        yaxis label="Number of Patients";
+ 220        
+ 221        run;
+ 
+ NOTE: PROCEDURE SGPLOT used (Total process time):
+       real time           0.20 seconds
+       user cpu time       0.06 seconds
+       system cpu time     0.01 seconds
+       memory              2516.37k
+       OS Memory           43436.00k
+       Timestamp           12/03/2026 10:50:25 PM
+       Step Count                        28  Switch Count  2
+       Page Faults                       0
+       Page Reclaims                     880
+       Page Swaps                        0
+       Voluntary Context Switches        230
+       Involuntary Context Switches      2
+       Block Input Operations            0
+       Block Output Operations           464
+       
+ NOTE: There were 500 observations read from the data set FINAL.BC.
+ 
+ 222        
+ 223        /*************************************************************************/
+ 224        /* CRUDE LOGISTIC REGRESSION                                             */
+ 225        /*************************************************************************/
+ 226        
+ 227        ods text="
+ 228        ^{style [fontweight=bold fontsize=14pt]
+ 229        Crude Logistic Regression Results}
+ 230        
+ 231        The crude model evaluates the association between rural versus urban
+ 232        residence and breast cancer screening completion without adjustment
+ 233        for other patient characteristics.
+ 234        ";
+ 235        
+ 236        title1 "Crude Logistic Regression";
+ 237        
+ 238        proc logistic data=final.bc descending;
+ NOTE: Data file FINAL.BC.DATA is in a format that is native to another host, or the file encoding does not match the session 
+       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce 
+       performance.
+ 239        
+ 240        class Rural_Urban (ref='Urban')
+ 241              / param=ref;
+ 242        
+ 243        model Up_To_Date_Screening =
+ 244              Rural_Urban;
+ 245        
+ 246        oddsratio Rural_Urban;
+ 247        
+ 248        run;
+ 
+ NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening='Yes'.
+ NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+ NOTE: There were 500 observations read from the data set FINAL.BC.
+ NOTE: PROCEDURE LOGISTIC used (Total process time):
+       real time           0.50 seconds
+       user cpu time       0.17 seconds
+       system cpu time     0.01 seconds
+       memory              6323.67k
+       OS Memory           46136.00k
+       Timestamp           12/03/2026 10:50:25 PM
+       Step Count                        29  Switch Count  0
+       Page Faults                       0
+       Page Reclaims                     1827
+       Page Swaps                        0
+       Voluntary Context Switches        446
+       Involuntary Context Switches      4
+       Block Input Operations            0
+       Block Output Operations           616
+       
+ 
+ 249        
+ 250        /*************************************************************************/
+ 251        /* ADJUSTED LOGISTIC REGRESSION                                          */
+ 252        /*************************************************************************/
+ 253        
+ 254        ods text="
+ 255        ^{style [fontweight=bold fontsize=14pt]
+ 256        Adjusted Logistic Regression Results}
+ 257        
+ 258        The adjusted model evaluates the association between residence and
+ 259        screening completion after controlling for age, insurance status,
+ 260        annual wellness visits, primary care provider assignment,
+ 261        and reminder status.
+ 262        ";
+ 263        
+ 264        title1 "Adjusted Logistic Regression";
+ 265        
+ 266        proc logistic data=final.bc descending;
+ NOTE: Data file FINAL.BC.DATA is in a format that is native to another host, or the file encoding does not match the session 
+       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce 
+       performance.
+ 267        
+ 268        class
+ 269              Rural_Urban(ref='Urban')
+ 270              Insurance(ref='Commercial')
+ 271              Annual_Wellness_Visit(ref='No')
+ 272              PCP_Assigned(ref='No')
+ 273              Reminder_Sent(ref='No')
+ 274              / param=ref;
+ 275        
+ 276        model Up_To_Date_Screening =
+ 277              Age
+ 278              Rural_Urban
+ 279              Insurance
+ 280              Annual_Wellness_Visit
+ 281              PCP_Assigned
+ 282              Reminder_Sent;
+ 283        
+ 284        run;
+ 
+ NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening='Yes'.
+ NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+ NOTE: There were 500 observations read from the data set FINAL.BC.
+ NOTE: PROCEDURE LOGISTIC used (Total process time):
+       real time           0.09 seconds
+       user cpu time       0.09 seconds
+       system cpu time     0.00 seconds
+       memory              2387.65k
+       OS Memory           44464.00k
+       Timestamp           12/03/2026 10:50:25 PM
+       Step Count                        30  Switch Count  0
+       Page Faults                       0
+       Page Reclaims                     172
+       Page Swaps                        0
+       Voluntary Context Switches        5
+       Involuntary Context Switches      0
+       Block Input Operations            0
+       Block Output Operations           152
+       
+ 
+ 285        
+ 286        /*************************************************************************/
+ 287        /* INTERPRETATION                                                        */
+ 288        /*************************************************************************/
+ 289        
+ 290        ods text="
+ 291        ^{style [fontweight=bold fontsize=14pt]
+ 292        Interpretation of Findings}
+ 293        
+ 294        The crude logistic regression analysis showed that rural patients had significantly lower odds of being up-to-date on
+ 294      ! breast cancer screening compared to urban patients. After adjusting for age, insurance status, annual wellness visits,
+ 294      ! primary care provider assignment, and reminder status, rural residence remained a significant predictor of lower
+ 294      ! screening completion. These findings suggest that screening disparities exist between rural and urban patients and are
+ 294      ! not fully explained by the healthcare access variables included in this analysis.
+ 295        ";
+ 296        
+ 297        /*************************************************************************/
+ 298        /* ANALYTICS SUMMARY                                                      */
+ 299        /*************************************************************************/
+ 300        
+ 301        ods text="
+ 302        ^{style [fontweight=bold fontsize=14pt]
+ 303        Analytics Summary}
+ 304        
+ 305        This analysis identified a meaningful disparity in breast cancer screening completion between rural and urban patients.
+ 305      ! Rural patients were less likely to be current with recommended screening guidelines, even after adjustment for
+ 305      ! demographic and access-to-care factors. These findings suggest that additional barriers may affect screening
+ 305      ! participation among rural populations and support the need for targeted quality improvement efforts aimed at increasing
+ 305      ! screening access and reducing disparities.
+ 306        ";
+ 307        
+ 308        /*************************************************************************/
+ 309        /* CLOSE ODS                                                             */
+ 310        /*************************************************************************/
+ 311        ods graphics off;
+ 312        ods html close;
+ 313        
+ 314        
+ 315        OPTIONS NONOTES NOSTIMER NOSOURCE NOSYNTAXCHECK;
+ 325        
